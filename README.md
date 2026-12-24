@@ -5,8 +5,7 @@
 </p>
 
 <p align="center">
-  설정 한 줄도 신중하게 확인하고,<br>
-  다른 분야의 동료들과 협력하며 의견을 조율하는 엔지니어입니다.
+  <img width="480" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/profile-message.svg" alt="설정 한 줄도 신중하게 확인하고, 다른 분야의 동료들과 협력하며 의견을 조율하는 엔지니어입니다." />
 </p>
 
 # Tech Stack
