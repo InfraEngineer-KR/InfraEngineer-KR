@@ -1,7 +1,7 @@
-<img width="100%" alt="네트워크 엔지니어 이민성 | Network & Infrastructure" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-banner.svg" />
+<img width="100%" alt="네트워크 엔지니어 이민성 | Network & Infrastructure" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/network-banner.svg" />
 
 <p align="center">
-  <img width="880" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-intro.svg" alt="네트워크를 중심으로 IT 인프라 전반을 이해합니다." />
+  <img width="880" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/network-intro.svg" alt="네트워크를 중심으로 IT 인프라 전반을 이해합니다." />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <h2 align="center">Network &amp; Security</h2>
 <p align="center">
-<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/switch.svg" /> &nbsp; <img width="64" height="64" alt="router" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/router.svg" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" /> &nbsp; <img width="216" height="64" alt="VLAN, OSPF/BGP, IPsec VPN" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-icons.svg" />
+<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://raw.githubusercontent.com/NetworkEngineer-KR/Network-Knowledge-Base/main/assets/switch.svg" /> &nbsp; <img width="64" height="64" alt="router" src="https://raw.githubusercontent.com/NetworkEngineer-KR/Network-Knowledge-Base/main/assets/router.svg" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" /> &nbsp; <img width="216" height="64" alt="VLAN, OSPF/BGP, IPsec VPN" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/network-icons.svg" />
 </p>
 <p align="center"><b>Cisco Nexus · Catalyst · Switch · Router · ASA · IPsec VPN<br>vPC · VRF · VLAN · OSPF · BGP · VRRP</b></p>
 
@@ -34,7 +34,7 @@
 <table align="center">
 <tr>
 <td align="center" width="355">
-  <a href="https://www.credly.com/org/cisco/badge/ccna"><img src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/ccna-display.svg" width="152" alt="Cisco CCNA 공식 배지" /></a>
+  <a href="https://www.credly.com/org/cisco/badge/ccna"><img src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/ccna-display.svg" width="152" alt="Cisco CCNA 공식 배지" /></a>
   <h3>Cisco CCNA</h3>
   <b>200-301</b>
 </td>
@@ -51,7 +51,7 @@
 <table align="center">
 <tr>
 <td align="center" width="234">
-  <img src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/qualification-book.svg" height="112" alt="정보처리기사 국가기술자격증 표지 일러스트" />
+  <img src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/qualification-book.svg" height="112" alt="정보처리기사 국가기술자격증 표지 일러스트" />
   <h3>정보처리기사</h3>
 </td>
 <td align="center" width="234">
@@ -59,7 +59,7 @@
   <h3>리눅스마스터 1급</h3>
 </td>
 <td align="center" width="234">
-  <img src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/qualification-book.svg" height="112" alt="프로그래밍기능사 국가기술자격증 표지 일러스트" />
+  <img src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/qualification-book.svg" height="112" alt="프로그래밍기능사 국가기술자격증 표지 일러스트" />
   <h3>프로그래밍기능사</h3>
 </td>
 </tr>
@@ -69,11 +69,11 @@
 
 # Network Atlas
 
-[![Network Atlas · 네트워크, 모니터링, 개발 기술 연결망](https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/refs/heads/main/assets/map.svg)](https://github.com/InfraEngineer-KR/Network-Knowledge-Base)
+[![Network Atlas · 네트워크, 모니터링, 개발 기술 연결망](https://raw.githubusercontent.com/NetworkEngineer-KR/Network-Knowledge-Base/refs/heads/main/assets/map.svg)](https://github.com/NetworkEngineer-KR/Network-Knowledge-Base)
 
 # Projects
 
-[![핀코어뱅크 · 금융 데이터센터 코어 이중화](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/fincore.svg)](https://github.com/InfraEngineer-KR/bank-network-virtualization)
+[![핀코어뱅크 · 금융 데이터센터 코어 이중화](https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/fincore.svg)](https://github.com/NetworkEngineer-KR/bank-network-virtualization)
 
 ### 단일 회선 장애 테스트에서 약 3초 만에 통신 복구
 
@@ -81,12 +81,12 @@
 
 가상화 팀과 서버별 통신 경로를 정하고, Cisco Nexus 두 대를 vPC로 묶었습니다. LACP Fast를 적용한 뒤 회선을 직접 끊어 남은 경로로 통신이 복구되는 시간을 측정했습니다.
 
-**[저장소 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization)　 ·　 [네트워크 구성도 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)　 ·　 [가상화 구성도 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/virtualization-architecture.png)**
+**[저장소 ↗](https://github.com/NetworkEngineer-KR/bank-network-virtualization)　 ·　 [네트워크 구성도 ↗](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)　 ·　 [가상화 구성도 ↗](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/virtualization-architecture.png)**
 
 <details>
 <summary><b>구성도와 검증 결과 3건 펼쳐보기</b></summary>
 
-[![핀코어뱅크 네트워크 구성도](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)
+[![핀코어뱅크 네트워크 구성도](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)](https://github.com/NetworkEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)
 
 ### 장애 조건별 테스트
 
@@ -100,7 +100,7 @@
 
 <br>
 
-[![첫걸음 · AIoT 신생아 케어 모니터링](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/babycare.svg)](https://github.com/InfraEngineer-KR/BabyCare)
+[![첫걸음 · AIoT 신생아 케어 모니터링](https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/babycare.svg)](https://github.com/NetworkEngineer-KR/BabyCare)
 
 ### 센서 수치와 실시간 영상을 하나의 앱으로
 
@@ -108,12 +108,12 @@
 
 보호자가 아기의 상태와 방 안 환경을 함께 볼 수 있도록 Node.js 서버와 Android 앱을 연결했습니다. 온습도와 체온은 Socket.IO로 갱신하고, 카메라 영상은 HLS로 재생하도록 구현했습니다.
 
-**[저장소 ↗](https://github.com/InfraEngineer-KR/BabyCare)　 ·　 [서버 코드 ↗](https://github.com/InfraEngineer-KR/BabyCare/tree/main/nodeserver)　 ·　 [Android 코드 ↗](https://github.com/InfraEngineer-KR/BabyCare/tree/main/Android)**
+**[저장소 ↗](https://github.com/NetworkEngineer-KR/BabyCare)　 ·　 [서버 코드 ↗](https://github.com/NetworkEngineer-KR/BabyCare/tree/main/nodeserver)　 ·　 [Android 코드 ↗](https://github.com/NetworkEngineer-KR/BabyCare/tree/main/Android)**
 
 <details>
 <summary><b>시스템 구성도와 데이터 처리 방식 펼쳐보기</b></summary>
 
-[![첫걸음 시스템 구성도](https://github.com/InfraEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)](https://github.com/InfraEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)
+[![첫걸음 시스템 구성도](https://github.com/NetworkEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)](https://github.com/NetworkEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)
 
 ### 데이터별 처리 방식
 
@@ -139,4 +139,4 @@
 
 <br>
 
-![매일 자동 갱신되는 최근 1년 GitHub 기여 활동](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/contribution-trail.svg)
+![매일 자동 갱신되는 최근 1년 GitHub 기여 활동](https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/contribution-trail.svg)
