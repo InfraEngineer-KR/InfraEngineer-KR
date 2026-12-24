@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300"><title>첫걸음 · 신생아 케어 모니터링</title>
+<defs>
+<radialGradient id="sky" cx="80%" cy="42%" r="74%"><stop stop-color="#513976"/><stop offset="1" stop-color="#191832"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".14"/></pattern>
+<linearGradient id="steel" x2="0.8" y2="1"><stop stop-color="#5996b6"/><stop offset="1" stop-color="#193752"/></linearGradient>
+<clipPath id="clip"><rect width="1000" height="300" rx="22"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1000" height="300" fill="url(#sky)"/><rect x="490" width="510" height="300" fill="url(#dots)"/>
+<g fill="none" stroke="#b6a7fc" opacity=".2"><circle cx="753" cy="150" r="184"/><circle cx="753" cy="150" r="147"/></g>
+<path d="M695 265h118l-20-50h-78Z" fill="#9e91cd"/><rect x="666" y="260" width="172" height="10" rx="5" fill="#ded7ff"/>
+<rect x="579" y="41" width="354" height="202" rx="27" fill="#8577b6"/><rect x="576" y="34" width="354" height="202" rx="27" fill="#ded9ff"/>
+<rect x="586" y="44" width="334" height="181" rx="19" fill="#252149"/>
+<circle cx="608" cy="64" r="4.5" fill="#5cf8cc"><animate attributeName="opacity" values="1;.35;1" dur="3s" repeatCount="indefinite"/></circle><text x="620" y="69" fill="#c5b9ff" font-size="13" font-family="sans-serif" letter-spacing="2">LIVE</text>
+<path d="M862 63a25 25 0 1 0 27 33 27 27 0 0 1-27-33" fill="#ffda8c"/>
+<g fill="#ffe9b5"><path transform="translate(666 100)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(813 78)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(902 132)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(625 144)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(875 160)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(555 74)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(957 209)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/><path transform="translate(532 201)" d="M0 -8L2 -2 7 0 2 2 0 8 -2 2 -7 0 -2 -2Z"/></g>
+<path d="M637 221Q660 143 755 147T880 224Z" fill="#7161b0"/>
+<g transform="rotate(-9 746 145)"><circle cx="688" cy="147" r="13" fill="#f7b9a9"/><circle cx="801" cy="147" r="13" fill="#f7b9a9"/>
+<ellipse cx="745" cy="139" rx="58" ry="52" fill="#ffdac1"/>
+<path d="M685 133Q690 64 738 70Q791 70 806 133Q742 104 685 133" fill="#ae95fc"/>
+<path d="M688 126Q744 103 803 126" stroke="#d2c1ff" stroke-width="16" stroke-linecap="round" fill="none"/>
+<circle cx="729" cy="70" r="14" fill="#e6dfff"/>
+<path d="M711 144q9 10 18 0m31 0q9 10 18 0m-40 14q6 5 12 0" stroke="#6d4556" fill="none" stroke-width="3.5" stroke-linecap="round"/>
+<g fill="#f6a29d"><ellipse cx="710" cy="158" rx="9" ry="5"/><ellipse cx="781" cy="158" rx="9" ry="5"/></g></g>
+<path d="M611 225Q661 155 754 183T901 225" fill="#a696ff"/>
+<path d="M684 225Q769 155 876 185L903 225" fill="#cab9ff"/>
+<rect x="824" y="172" width="140" height="81" rx="19" fill="#322759" stroke="#9789d2" stroke-width="2"/>
+<path d="M843 193q-11-13 -11 0t11 15q11-9 11-15t-11 0" fill="#ff99bc" transform="translate(10 4)"/>
+<path d="M879 190h60m-60 12h40" stroke="#dad3ff" stroke-width="5" stroke-linecap="round"/>
+<path d="M842 229 H861 L869 219 L878 239 L890 214 L900 229 H947" fill="none" stroke="#69f2df" stroke-width="10" opacity=".1"/><path d="M842 229 H861 L869 219 L878 239 L890 214 L900 229 H947" fill="none" stroke="#69f2df" stroke-width="2.5"/><circle r="4" fill="#fff"><animateMotion path="M842 229 H861 L869 219 L878 239 L890 214 L900 229 H947" dur="3.8s" repeatCount="indefinite"/></circle>
+<g font-family="Noto Sans CJK KR,Malgun Gothic,sans-serif">
+<path d="M42 45h30" stroke="#d0b4ff" stroke-width="4"/>
+<text x="85" y="51" fill="#d0b4ff" font-size="18" font-weight="700" letter-spacing="3" xml:space="preserve">02   /   AIoT</text>
+<text x="39" y="130" font-size="56" font-weight="bold" fill="#ffffff" letter-spacing="-2">첫걸음</text>
+<text x="42" y="177" fill="#e4ecff" font-size="28" font-weight="500">신생아 케어 모니터링</text>
+<path d="M42 215H450" stroke="#d0b4ff" opacity=".28"/>
+<text x="42" y="257" font-size="20" xml:space="preserve" fill="#d0b4ff" font-weight="600">Node.js    ·    Android    ·    Kubernetes</text></g></g></svg>
