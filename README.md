@@ -66,13 +66,18 @@
 
 # Projects
 
-## 01　핀코어뱅크  ·  금융 데이터센터 네트워크
+[![핀코어뱅크 · 금융 데이터센터 코어 이중화](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/fincore.svg)](https://github.com/InfraEngineer-KR/bank-network-virtualization)
 
-**RAPA 최종 프로젝트**　 /　5인 팀　 /　주센터 코어 설계·구축 및 장애 검증
+### 단일 회선 장애 테스트에서 약 3초 만에 통신 복구
 
-### 회선 하나가 끊겼을 때, 통신은 약 3초 만에 복구됐습니다.
+**주센터 코어 담당**　·　RAPA 최종 프로젝트　·　5인 팀
 
-서울 주센터와 대전 재해복구센터를 연결하는 금융 인프라를 설계했습니다. 저는 가상화 팀과 서버별 통신 경로와 IP 대역을 정하고, 주센터의 Cisco Nexus 두 대를 vPC로 묶어 평상시에도 양쪽 회선을 사용할 수 있게 구성했습니다.
+가상화 팀과 서버별 통신 경로를 정하고, Cisco Nexus 두 대를 vPC로 묶었습니다. LACP Fast를 적용한 뒤 회선을 직접 끊어 남은 경로로 통신이 복구되는 시간을 측정했습니다.
+
+**[저장소 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization)　 ·　 [네트워크 구성도 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)　 ·　 [가상화 구성도 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/virtualization-architecture.png)**
+
+<details>
+<summary><b>구성도와 검증 결과 3건 펼쳐보기</b></summary>
 
 [![핀코어뱅크 네트워크 구성도](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)](https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png)
 
@@ -84,17 +89,22 @@
 | **Keepalive 단절** | Peer-Link가 정상인 상태로 Keepalive 경로만 차단 | **기존 통신 유지** |
 | **라우팅 분리** | 계정계·정보계·관리망의 VRF별 라우팅 테이블 대조 | **업무망별 경로 분리 확인** |
 
-<p align="center"><b><a href="https://github.com/InfraEngineer-KR/bank-network-virtualization">프로젝트 보기 ↗</a>　 ·　 <a href="https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/network-architecture.png">네트워크 구성도 확대 ↗</a>　 ·　 <a href="https://github.com/InfraEngineer-KR/bank-network-virtualization/raw/main/images/virtualization-architecture.png">가상화 구성도 ↗</a></b></p>
+</details>
 
 <br>
 
-## 02　첫걸음  ·  AIoT 신생아 케어 시스템
+[![첫걸음 · AIoT 신생아 케어 모니터링](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/babycare.svg)](https://github.com/InfraEngineer-KR/BabyCare)
 
-**성결대학교 졸업작품**　 /　Node.js 서버 · Android 앱 개발 및 Kubernetes 배포
+### 센서 수치와 실시간 영상을 하나의 앱으로
 
-### 센서 수치와 실시간 영상을 한 화면에서 확인하도록 만들었습니다.
+**서버·Android 개발 및 배포 담당**　·　성결대학교 졸업작품
 
-보호자가 아기 주변의 온습도와 체온 변화를 보면서 카메라 영상도 확인할 수 있도록 서버와 앱을 연결했습니다. 데이터의 종류에 따라 전송 방식을 나누고, Flask 분석 결과를 Node.js 서버를 통해 앱에 전달했습니다.
+보호자가 아기의 상태와 방 안 환경을 함께 볼 수 있도록 Node.js 서버와 Android 앱을 연결했습니다. 온습도와 체온은 Socket.IO로 갱신하고, 카메라 영상은 HLS로 재생하도록 구현했습니다.
+
+**[저장소 ↗](https://github.com/InfraEngineer-KR/BabyCare)　 ·　 [서버 코드 ↗](https://github.com/InfraEngineer-KR/BabyCare/tree/main/nodeserver)　 ·　 [Android 코드 ↗](https://github.com/InfraEngineer-KR/BabyCare/tree/main/Android)**
+
+<details>
+<summary><b>시스템 구성도와 데이터 처리 방식 펼쳐보기</b></summary>
 
 [![첫걸음 시스템 구성도](https://github.com/InfraEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)](https://github.com/InfraEngineer-KR/BabyCare/raw/main/assets/system_architecture.png)
 
@@ -108,7 +118,7 @@
 
 서버를 Docker 이미지로 만들고 Kubernetes에 배포했습니다.
 
-<p align="center"><b><a href="https://github.com/InfraEngineer-KR/BabyCare">프로젝트 보기 ↗</a>　 ·　 <a href="https://github.com/InfraEngineer-KR/BabyCare/tree/main/nodeserver">서버 코드 ↗</a>　 ·　 <a href="https://github.com/InfraEngineer-KR/BabyCare/tree/main/Android">Android 코드 ↗</a></b></p>
+</details>
 
 <br>
 
