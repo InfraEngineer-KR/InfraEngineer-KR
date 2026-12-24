@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 100" width="880" height="100">
+<title>네트워크를 중심으로 IT 인프라 전반을 이해합니다.</title>
+<defs>
+<linearGradient id="wave" gradientUnits="userSpaceOnUse" x1="-300" x2="0">
+<stop stop-color="#159eaa"/><stop offset=".5" stop-color="#61b6ff"/><stop offset="1" stop-color="#159eaa"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;1180 0" dur="5s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<text x="440" y="52" text-anchor="middle" font-family="Noto Sans CJK KR,Malgun Gothic,sans-serif" font-size="33" font-weight="bold" fill="url(#wave)">네트워크를 중심으로 IT 인프라 전반을 이해합니다.</text>
+<g stroke="#2194a8" fill="#123650" stroke-width="2">
+<path d="M215 81H665" opacity=".55"/>
+<circle cx="215" cy="81" r="5"/><circle cx="365" cy="81" r="5"/><circle cx="515" cy="81" r="5"/><circle cx="665" cy="81" r="5"/></g>
+<circle cx="215" cy="81" r="5" fill="#50e5d1"><animate attributeName="cx" values="215;365;515;665;665" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;1;0" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
