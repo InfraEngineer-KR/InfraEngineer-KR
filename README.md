@@ -1,4 +1,4 @@
-<img width="100%" alt="네트워크 엔지니어 이민성 | Network & Infrastructure" src="https://capsule-render.vercel.app/api?type=waving&section=header&color=0:102647,100:087E91&height=220&text=%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%20%EC%9D%B4%EB%AF%BC%EC%84%B1&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Network%20%C2%B7%20Infrastructure&descSize=21&descAlignY=57" />
+<img width="100%" alt="네트워크 엔지니어 이민성 | Network & Infrastructure" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-banner.svg" />
 
 <p align="center">
   <img width="880" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-intro.svg" alt="네트워크를 중심으로 IT 인프라 전반을 이해합니다." />
@@ -13,7 +13,7 @@
 
 <h2 align="center">Network &amp; Security</h2>
 <p align="center">
-<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/switch.svg" /> &nbsp; <img width="64" height="64" alt="router" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/router.svg" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" />
+<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/switch.svg" /> &nbsp; <img width="64" height="64" alt="router" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/router.svg" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" /> &nbsp; <img width="216" height="64" alt="VLAN, OSPF/BGP, IPsec VPN" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-icons.svg" />
 </p>
 <p align="center"><b>Cisco Nexus · Catalyst · Switch · Router · ASA · IPsec VPN<br>vPC · VRF · VLAN · OSPF · BGP · VRRP</b></p>
 
