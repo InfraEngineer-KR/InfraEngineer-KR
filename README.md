@@ -13,9 +13,9 @@
 
 <h2 align="center">Network &amp; Security</h2>
 <p align="center">
-<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://img.icons8.com/color/96/switch.png" /> &nbsp; <img width="64" height="64" alt="router" src="https://img.icons8.com/color/96/router.png" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" />
+<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/switch.svg" /> &nbsp; <img width="64" height="64" alt="router" src="https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/router.svg" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" />
 </p>
-<p align="center"><b>Cisco Nexus · Catalyst · ASA · IPsec VPN<br>vPC · VRF · VLAN · OSPF · BGP · VRRP</b></p>
+<p align="center"><b>Cisco Nexus · Catalyst · Switch · Router · ASA · IPsec VPN<br>vPC · VRF · VLAN · OSPF · BGP · VRRP</b></p>
 
 <h2 align="center">Virtualization &amp; Cloud</h2>
 <p align="center">
@@ -28,6 +28,12 @@
 <img width="350" alt="Node.js, MongoDB, Android Studio, Raspberry Pi, Git" src="https://skillicons.dev/icons?i=nodejs,mongodb,androidstudio,raspberrypi,git" />
 </p>
 <p align="center"><b>Node.js · MongoDB · Android Studio · Raspberry Pi · Git</b></p>
+
+<h2 align="center">Monitoring</h2>
+<p align="center">
+<img width="136" alt="Prometheus, Grafana" src="https://skillicons.dev/icons?i=prometheus,grafana" />
+</p>
+<p align="center"><b>Prometheus · Grafana</b></p>
 
 # Certifications
 
@@ -69,7 +75,7 @@
 
 # Network Atlas
 
-[![Network Atlas · 네트워크 노트와 BabyCare 서버 및 Android 개발 흐름](https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/map.svg)](https://github.com/InfraEngineer-KR/Network-Knowledge-Base)
+[![Network Atlas · 네트워크, 모니터링, 개발 기술 연결망](https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/map.svg?v=web1)](https://github.com/InfraEngineer-KR/Network-Knowledge-Base)
 
 # Projects
 
