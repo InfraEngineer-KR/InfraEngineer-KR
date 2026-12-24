@@ -1,6 +1,8 @@
 <img width="100%" alt="네트워크 엔지니어 이민성 | Network & Infrastructure" src="https://capsule-render.vercel.app/api?type=waving&section=header&color=0:102647,100:087E91&height=220&text=%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%20%EC%9D%B4%EB%AF%BC%EC%84%B1&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Network%20%C2%B7%20Infrastructure&descSize=21&descAlignY=57" />
 
-<h2 align="center">네트워크를 중심으로 IT 인프라 전반을 이해합니다.</h2>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=78&text=%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20IT%20%EC%9D%B8%ED%94%84%EB%9D%BC%20%EC%A0%84%EB%B0%98%EC%9D%84%20%EC%9D%B4%ED%95%B4%ED%95%A9%EB%8B%88%EB%8B%A4.&fontSize=32&fontColor=189DA5&fontAlignY=55&animation=fadeIn" alt="네트워크를 중심으로 IT 인프라 전반을 이해합니다." />
+</p>
 
 <p align="center">금융 데이터센터의 코어 스위치부터 모바일 앱까지,<br>데이터가 오가는 경로를 직접 설계하고 장애 상황에서 검증했습니다.</p>
 
