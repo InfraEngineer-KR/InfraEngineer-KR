@@ -19,21 +19,15 @@
 
 <h2 align="center">Virtualization &amp; Cloud</h2>
 <p align="center">
-<img width="350" alt="Linux, Ubuntu, AWS, Docker, Kubernetes" src="https://skillicons.dev/icons?i=linux,ubuntu,aws,docker,kubernetes" />
+<img width="494" alt="Linux, Ubuntu, AWS, Docker, Kubernetes, Prometheus, Grafana" src="https://skillicons.dev/icons?i=linux,ubuntu,aws,docker,kubernetes,prometheus,grafana" />
 </p>
-<p align="center"><b>VMware vSphere · ESXi · vCenter · Linux · AWS · Docker · Kubernetes</b></p>
+<p align="center"><b>VMware vSphere · ESXi · vCenter · Linux · AWS · Docker · Kubernetes · Prometheus · Grafana</b></p>
 
 <h2 align="center">Server &amp; Tools</h2>
 <p align="center">
 <img width="350" alt="Node.js, MongoDB, Android Studio, Raspberry Pi, Git" src="https://skillicons.dev/icons?i=nodejs,mongodb,androidstudio,raspberrypi,git" />
 </p>
 <p align="center"><b>Node.js · MongoDB · Android Studio · Raspberry Pi · Git</b></p>
-
-<h2 align="center">Monitoring</h2>
-<p align="center">
-<img width="136" alt="Prometheus, Grafana" src="https://skillicons.dev/icons?i=prometheus,grafana" />
-</p>
-<p align="center"><b>Prometheus · Grafana</b></p>
 
 # Certifications
 
