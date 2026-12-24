@@ -4,7 +4,10 @@
   <img width="880" src="https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/network-intro.svg" alt="네트워크를 중심으로 IT 인프라 전반을 이해합니다." />
 </p>
 
-<p align="center">금융 데이터센터의 코어 스위치부터 모바일 앱까지,<br>데이터가 오가는 경로를 직접 설계하고 장애 상황에서 검증했습니다.</p>
+<p align="center">
+  설정 한 줄도 신중하게 확인하고,<br>
+  다른 분야의 동료들과 협력하며 의견을 조율하는 엔지니어입니다.
+</p>
 
 # Tech Stack
 
