@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img width="880" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/main/profile-message.svg?v=2" alt="설정 한 줄도 신중하게 확인하고, 다른 분야의 동료들과 협력하며 의견을 조율하는 네트워크 엔지니어입니다." />
+  <img width="880" src="https://raw.githubusercontent.com/NetworkEngineer-KR/NetworkEngineer-KR/46aab0877cbd527d561c329809a17eeb8e31b3cc/profile-message.svg" alt="설정 한 줄도 신중하게 확인하고, 다른 분야의 동료들과 협력하며 의견을 조율하는 네트워크 엔지니어입니다." />
 </p>
 
 # Tech Stack
