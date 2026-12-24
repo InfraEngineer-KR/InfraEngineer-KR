@@ -75,7 +75,7 @@
 
 # Network Atlas
 
-[![Network Atlas · 네트워크, 모니터링, 개발 기술 연결망](https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/main/assets/map.svg?v=web1)](https://github.com/InfraEngineer-KR/Network-Knowledge-Base)
+[![Network Atlas · 네트워크, 모니터링, 개발 기술 연결망](https://raw.githubusercontent.com/InfraEngineer-KR/Network-Knowledge-Base/refs/heads/main/assets/map.svg)](https://github.com/InfraEngineer-KR/Network-Knowledge-Base)
 
 # Projects
 
