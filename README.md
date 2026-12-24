@@ -132,4 +132,4 @@
 
 <br>
 
-![기여 활동 그래프 · 2025.12.21 – 2026.12.24](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/contribution-trail.svg)
+![매일 자동 갱신되는 최근 1년 GitHub 기여 활동](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/contribution-trail.svg)
