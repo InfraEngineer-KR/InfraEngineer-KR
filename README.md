@@ -129,3 +129,7 @@
 | 전공 | 성결대학교 정보통신공학과 |
 | 교육 | 한국전파진흥협회(RAPA) 클라우드 보안 전문가 양성과정 · 1,000시간 |
 | 수상 | 2025 성결대학교 졸업작품 기획 경진대회 최우수상 |
+
+<br>
+
+![기여 활동 그래프 · 2025.12.21 – 2026.12.24](https://raw.githubusercontent.com/InfraEngineer-KR/InfraEngineer-KR/main/contribution-trail.svg)
