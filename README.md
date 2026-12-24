@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=165&section=header&text=InfraEngineer-KR&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Network%20and%20Infrastructure%20Engineer%20%C2%B7%20Lee%20Minsung&descAlignY=62&descSize=16" width="100%" alt="InfraEngineer-KR · Network & Infrastructure Engineer | Lee Minsung"/>
-</div>
-
 ### 안녕하세요, 네트워크 엔지니어 이민성입니다.
 
 네트워크를 중심으로 **서버·가상화·보안·애플리케이션이 어떻게 연결되는지** 이해하고 있습니다.  
@@ -75,7 +71,3 @@
 | 전공 | 성결대학교 정보통신공학과 |
 | 교육 | 한국전파진흥협회(RAPA) 클라우드 보안 전문가 양성과정 · 1,000시간 |
 | 수상 | 2025 성결대학교 졸업작품 기획 경진대회 최우수상 |
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt=""/>
-</div>
