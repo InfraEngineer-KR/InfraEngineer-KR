@@ -1,21 +1,37 @@
-### 안녕하세요, 네트워크 엔지니어 이민성입니다.
+<img width="100%" alt="네트워크 엔지니어 이민성 | Network & Infrastructure" src="https://capsule-render.vercel.app/api?type=waving&section=header&color=0:102647,100:087E91&height=220&text=%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%20%EC%9D%B4%EB%AF%BC%EC%84%B1&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Network%20%C2%B7%20Infrastructure&descSize=21&descAlignY=57" />
 
-네트워크를 중심으로 **서버·가상화·보안·애플리케이션이 어떻게 연결되는지** 이해하고 있습니다.  
-금융 데이터센터 프로젝트에서는 코어 이중화를 검증했고, 졸업작품에서는 센서 데이터가 서버를 거쳐 모바일 앱에 도달하는 과정까지 직접 구현했습니다.
+<h2 align="center">네트워크를 중심으로 IT 인프라 전반을 이해합니다.</h2>
 
-### Certifications
+<p align="center">금융 데이터센터의 코어 스위치부터 모바일 앱까지,<br>데이터가 오가는 경로를 직접 설계하고 장애 상황에서 검증했습니다.</p>
 
-<p align="left">
-  <img alt="Cisco-CCNA (200-301)" src="https://img.shields.io/badge/Cisco--CCNA%20(200--301)-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white"/>
-  <img alt="VMware-VCP-VVF Administrator" src="https://img.shields.io/badge/VMware--VCP--VVF%20Administrator-607078?style=for-the-badge&logo=vmware&logoColor=white"/>
-  <img alt="정보처리기사" src="https://img.shields.io/badge/%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%82%AC-0052CC?style=for-the-badge"/>
-  <img alt="리눅스마스터 1급" src="https://img.shields.io/badge/%EB%A6%AC%EB%88%85%EC%8A%A4%EB%A7%88%EC%8A%A4%ED%84%B0%201%EA%B8%89-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img alt="프로그래밍기능사" src="https://img.shields.io/badge/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EA%B8%B0%EB%8A%A5%EC%82%AC-4B5563?style=for-the-badge"/>
+# Tech Stack
+
+<h2 align="center">Network &amp; Security</h2>
+<p align="center">
+<img width="64" height="64" alt="cisco" src="https://cdn.simpleicons.org/cisco/1BA0D7" /> &nbsp; <img width="64" height="64" alt="switch" src="https://img.icons8.com/color/96/switch.png" /> &nbsp; <img width="64" height="64" alt="router" src="https://img.icons8.com/color/96/router.png" /> &nbsp; <img width="64" height="64" alt="firewall" src="https://img.icons8.com/color/96/firewall.png" />
 </p>
+<p align="center"><b>Cisco Nexus · Catalyst · ASA · IPsec VPN<br>vPC · VRF · VLAN · OSPF · BGP · VRRP</b></p>
 
-## Projects
+<h2 align="center">Virtualization &amp; Cloud</h2>
+<p align="center">
+<img width="350" alt="Linux, Ubuntu, AWS, Docker, Kubernetes" src="https://skillicons.dev/icons?i=linux,ubuntu,aws,docker,kubernetes" />
+</p>
+<p align="center"><b>VMware vSphere · ESXi · vCenter · Linux · AWS · Docker · Kubernetes</b></p>
 
-### 🏦 [핀코어뱅크](https://github.com/InfraEngineer-KR/bank-network-virtualization) · 금융 데이터센터 네트워크 이중화
+<h2 align="center">Server &amp; Tools</h2>
+<p align="center">
+<img width="350" alt="Node.js, MongoDB, Android Studio, Raspberry Pi, Git" src="https://skillicons.dev/icons?i=nodejs,mongodb,androidstudio,raspberrypi,git" />
+</p>
+<p align="center"><b>Node.js · MongoDB · Android Studio · Raspberry Pi · Git</b></p>
+
+# Certifications
+
+<h2 align="center">Cisco CCNA (200-301) &nbsp; · &nbsp; VMware VCP-VVF Administrator</h2>
+<h2 align="center">정보처리기사 &nbsp; · &nbsp; 리눅스마스터 1급 &nbsp; · &nbsp; 프로그래밍기능사</h2>
+
+# Projects
+
+## 🏦 [핀코어뱅크](https://github.com/InfraEngineer-KR/bank-network-virtualization) · 금융 데이터센터 네트워크 이중화
 
 **RAPA 최종 프로젝트** · 서울 주센터 및 대전 DR센터 설계 · 5인 팀
 
@@ -29,7 +45,7 @@
 
 `Cisco Nexus` `NX-OS` `vPC` `LACP` `VRF` · [네트워크 구성도 보기 ↗](https://github.com/InfraEngineer-KR/bank-network-virtualization#readme)
 
-### 👶 [첫걸음](https://github.com/InfraEngineer-KR/BabyCare) · AIoT 신생아 케어 시스템
+## 👶 [첫걸음](https://github.com/InfraEngineer-KR/BabyCare) · AIoT 신생아 케어 시스템
 
 **성결대학교 졸업작품** · 센서 데이터와 실시간 영상을 보호자의 스마트폰에 전달하는 서비스
 
@@ -39,32 +55,7 @@
 
 `Node.js` `Android` `MongoDB` `Docker` `Kubernetes` · [소스 코드 보기 ↗](https://github.com/InfraEngineer-KR/BabyCare)
 
-## Tech Stack
-
-**Networking & Security**
-
-<p align="left">
-  <img alt="Cisco IOS / FTD / ASA" src="https://img.shields.io/badge/Cisco%20IOS%20%2F%20FTD%20%2F%20ASA-1BA0D7?style=flat-square&logo=cisco&logoColor=white"/>
-  <img alt="OSPF | BGP | EIGRP" src="https://img.shields.io/badge/OSPF%20%7C%20BGP%20%7C%20EIGRP-0A66C2?style=flat-square"/>
-  <img alt="VRF | VLAN | HSRP/VRRP" src="https://img.shields.io/badge/VRF%20%7C%20VLAN%20%7C%20HSRP%2FVRRP-1E3A8A?style=flat-square"/>
-  <img alt="IPSec VPN | DMVPN" src="https://img.shields.io/badge/IPSec%20VPN%20%7C%20DMVPN-0F766E?style=flat-square"/>
-  <img alt="PNETLab | EVE-NG" src="https://img.shields.io/badge/PNETLab%20%7C%20EVE--NG-374151?style=flat-square"/>
-</p>
-
-**Virtualization, OS & Cloud**
-
-<p align="left">
-  <img alt="VMware vSphere / ESXi" src="https://img.shields.io/badge/VMware%20vSphere%20%2F%20ESXi-607078?style=flat-square&logo=vmware&logoColor=white"/>
-  <img alt="vSAN | iSCSI" src="https://img.shields.io/badge/vSAN%20%7C%20iSCSI-475569?style=flat-square"/>
-  <img alt="Rocky Linux" src="https://img.shields.io/badge/Rocky%20Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white"/>
-  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
-  <img alt="Windows Server" src="https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white"/>
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"/>
-</p>
-
-## About
+# About
 
 | 구분 | 내용 |
 | :--- | :--- |
