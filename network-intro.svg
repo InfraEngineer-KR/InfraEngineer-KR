@@ -26,17 +26,16 @@
 </defs>
 <g transform="translate(0 97)">
   <path d="M170 0H710" stroke="#258ea5" stroke-opacity=".65" stroke-width="2"/>
-  <path d="M255 -4l5 4-5 4M435 -4l5 4-5 4M615 -4l5 4-5 4" fill="none" stroke="#45a6c7" stroke-width="2" stroke-linecap="round"/>
   <g>
-    <animate attributeName="opacity" dur="3.6s" keyTimes="0;.06;.30;.37;.61;.68;.92;1" values="0;1;1;1;1;1;1;0" repeatCount="indefinite"/>
-    <animateTransform attributeName="transform" type="translate" dur="3.6s" keyTimes="0;.06;.30;.37;.61;.68;.92;1" values="190 0;194 0;319 0;381 0;499 0;561 0;686 0;690 0" repeatCount="indefinite"/>
+    <animate attributeName="opacity" dur="7.2s" keyTimes="0;.03;.15;.185;.305;.34;.46;.5;.54;.66;.695;.815;.85;.97;1" values="0;1;1;1;1;1;1;0;1;1;1;1;1;1;0" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" dur="7.2s" keyTimes="0;.03;.15;.185;.305;.34;.46;.5;.54;.66;.695;.815;.85;.97;1" values="190 0;194 0;319 0;381 0;499 0;561 0;686 0;690 0;686 0;561 0;499 0;381 0;319 0;194 0;190 0" repeatCount="indefinite"/>
     <circle r="14" fill="url(#glow)"/><circle r="5" fill="#54f5dd"/><circle r="2.6" fill="#ebfffc"/>
   </g>
   <use xlink:href="#pc" x="170"/><use xlink:href="#sw" x="350"/>
   <use xlink:href="#sw" x="530"/><use xlink:href="#pc" x="710"/>
-  <g transform="translate(192 0)"><animate attributeName="opacity" dur="3.6s" keyTimes="0;.06;.30;.37;.61;.68;.92;1" values=".7;1;0;0;0;0;0;.7" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
-  <g transform="translate(372 3)"><animate attributeName="opacity" dur="3.6s" keyTimes="0;.06;.30;.37;.61;.68;.92;1" values="0;0;1;1;0;0;0;0" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
-  <g transform="translate(552 3)"><animate attributeName="opacity" dur="3.6s" keyTimes="0;.06;.30;.37;.61;.68;.92;1" values="0;0;0;0;1;1;0;0" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
-  <g transform="translate(688 0)"><animate attributeName="opacity" dur="3.6s" keyTimes="0;.06;.30;.37;.61;.68;.92;1" values="0;0;0;0;0;0;1;0" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
+  <g transform="translate(192 0)"><animate attributeName="opacity" dur="7.2s" keyTimes="0;.03;.15;.185;.305;.34;.46;.5;.54;.66;.695;.815;.85;.97;1" values=".7;1;0;0;0;0;0;.7;0;0;0;0;0;1;.7" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
+  <g transform="translate(372 3)"><animate attributeName="opacity" dur="7.2s" keyTimes="0;.03;.15;.185;.305;.34;.46;.5;.54;.66;.695;.815;.85;.97;1" values="0;0;1;1;0;0;0;0;0;0;0;1;1;0;0" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
+  <g transform="translate(552 3)"><animate attributeName="opacity" dur="7.2s" keyTimes="0;.03;.15;.185;.305;.34;.46;.5;.54;.66;.695;.815;.85;.97;1" values="0;0;0;0;1;1;0;0;0;1;1;0;0;0;0" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
+  <g transform="translate(688 0)"><animate attributeName="opacity" dur="7.2s" keyTimes="0;.03;.15;.185;.305;.34;.46;.5;.54;.66;.695;.815;.85;.97;1" values="0;0;0;0;0;0;1;0;1;0;0;0;0;0;0" repeatCount="indefinite"/><circle r="12" fill="url(#glow)"/><circle r="3" fill="#baffed"/></g>
 </g>
 </svg>
