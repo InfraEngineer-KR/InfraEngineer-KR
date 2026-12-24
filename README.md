@@ -28,8 +28,41 @@
 
 # Certifications
 
-<h2 align="center">Cisco CCNA (200-301) &nbsp; · &nbsp; VMware VCP-VVF Administrator</h2>
-<h2 align="center">정보처리기사 &nbsp; · &nbsp; 리눅스마스터 1급 &nbsp; · &nbsp; 프로그래밍기능사</h2>
+<table align="center">
+<tr>
+<td align="center" width="355">
+  <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="68" height="68" alt="Cisco CCNA 아이콘" />
+  <h3>Cisco CCNA</h3>
+  <b>200-301</b>
+</td>
+<td align="center" width="355">
+  <img src="https://img.icons8.com/color/96/vmware.png" width="68" height="68" alt="VMware VCP-VVF 아이콘" />
+  <h3>VMware VCP-VVF</h3>
+  <b>Administrator</b>
+</td>
+</tr>
+</table>
+
+<br clear="both">
+
+<table align="center">
+<tr>
+<td align="center" width="234">
+  <img src="https://img.icons8.com/color/96/diploma.png" width="68" height="68" alt="정보처리기사 아이콘" />
+  <h3>정보처리기사</h3>
+</td>
+<td align="center" width="234">
+  <img src="https://img.icons8.com/color/96/linux.png" width="68" height="68" alt="리눅스마스터 1급 아이콘" />
+  <h3>리눅스마스터 1급</h3>
+</td>
+<td align="center" width="234">
+  <img src="https://img.icons8.com/color/96/source-code.png" width="68" height="68" alt="프로그래밍기능사 아이콘" />
+  <h3>프로그래밍기능사</h3>
+</td>
+</tr>
+</table>
+
+<br clear="both">
 
 # Projects
 
